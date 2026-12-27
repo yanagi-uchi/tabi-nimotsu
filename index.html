@@ -146,7 +146,7 @@ function demo(which){
 }
 for(const id of ['out','back'])$(id).innerHTML=Object.keys(air).map(k=>'<option value="'+k+'">'+air[k].name+'</option>').join('');
 $('model').innerHTML=cases.map((v,i)=>'<option value="'+i+'">'+v[0]+'　'+v[6].join('→')+'L　／　'+kg(v[4])+'</option>').join('')+'<option value="custom">手持ちのケース（手入力）</option>';
-$('model').addEventListener('change',e=>{if(e.isTrusted)own=true;loadModel()});
+$('model').addEventListener('change',e=>{if(e.isTrusted)own=$('model').value!=='custom';loadModel()});
 for(const k of ['out','back'])$(k).addEventListener('change',e=>{if(e.isTrusted)own=true;render()});
 for(const k of ['height','width','depth','shell','personal','cargo','gift','add'])$(k).addEventListener('input',e=>{
  if(e.isTrusted)own=true;
@@ -161,7 +161,7 @@ $('expand').addEventListener('change',e=>{
 });
 const ev1=(n,p)=>{try{const k='afd_e:'+n+':'+location.pathname+':'+(p.example||'t');if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(typeof window.gtag==='function')window.gtag('event',n,p)}catch(e){}};
 [['exampleA',0,'light'],['exampleB',1,'frame'],['exampleC',6,'expand']].forEach(([id,n,name])=>$(id).addEventListener('click',e=>{demo(n);if(e.isTrusted)ev1('calc_example',{tool_id:'carry',example:name})}));
-$('manual').addEventListener('click',e=>{if(e.isTrusted)own=true;if($('model').value!=='custom'){$('add').value=0;$('expand').checked=false}$('model').value='custom';loadModel();$('height').focus();$('height').select()});
+$('manual').addEventListener('click',e=>{own=false;if($('model').value!=='custom'){$('add').value=0;$('expand').checked=false}$('model').value='custom';loadModel();$('height').focus();$('height').select()});
 const examples={'#light':0,'#frame':1,'#expand-case':6};
 const initial=Object.prototype.hasOwnProperty.call(examples,location.hash)?examples[location.hash]:0;
 demo(initial);document.documentElement.classList.add('js');

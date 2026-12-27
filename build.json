@@ -48,7 +48,7 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/tabi-nimotsu",
- "build_id": "0cc600b8f3c0eaf0",
+ "build_id": "6cbe573b501fb5c6",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -61,7 +61,7 @@
   "assets/style.css": "048d9915585d172bea58011c684a6f4c4af0c6cb006b3edac979ba3dc97988d1",
   "assets/t.js": "2cf7ddddf05497e274f9d72746a5d9bd7f270ca47dc372079890c0b0c092e901",
   "changelog/index.html": "374267f7e1a295b7b4171ca4a72ffe5e1fb13ffed689b904fa459c0f5457c319",
-  "index.html": "09e6e53850d9f1b711b6dc569378d32089184907cc561b9061bef00145dc6b09",
+  "index.html": "90426fabafe780f9a22f26182b425c370a75d2dd6fb9fa2992fc25f6defe7f71",
   "privacy/index.html": "98c496ff7d42db6cc22d9f4bebdabbfe6696933aa58d849bf388ecfdf052b227",
   "robots.txt": "81d53c41af506055acf10465ee0b4d4dc6826333bc8204df3453693e1a0e01d0",
   "sitemap.xml": "f0a8f263b2c39f8c8c7f166ce4afb09f8dd5dd014558825965c2d1dbaed8965e"
